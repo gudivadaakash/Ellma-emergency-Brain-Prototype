@@ -1,0 +1,251 @@
+[
+ {
+  "query": "my friend is bleeding heavily from his leg",
+  "expect": "severe-bleeding",
+  "critical": true
+ },
+ {
+  "query": "blood won't stop coming out of the cut",
+  "expect": "severe-bleeding",
+  "critical": true
+ },
+ {
+  "query": "he has a deep cut and there is blood everywhere",
+  "expect": "severe-bleeding",
+  "critical": true
+ },
+ {
+  "query": "he stopped breathing and has no pulse",
+  "expect": "cpr-adult",
+  "critical": true
+ },
+ {
+  "query": "she collapsed and is not breathing",
+  "expect": [
+   "cpr-adult",
+   "unresponsive-breathing"
+  ],
+  "critical": true
+ },
+ {
+  "query": "my son is choking on food and can't breathe",
+  "expect": "choking-adult",
+  "critical": true
+ },
+ {
+  "query": "my frend is chocking",
+  "expect": "choking-adult"
+ },
+ {
+  "query": "a snake bit me on the foot",
+  "expect": "snakebite",
+  "critical": true
+ },
+ {
+  "query": "bitten by a cobra what do I do",
+  "expect": "snakebite",
+  "critical": true
+ },
+ {
+  "query": "bee sting and his face is swelling up",
+  "expect": "anaphylaxis",
+  "critical": true
+ },
+ {
+  "query": "allergic reaction, throat feels tight",
+  "expect": "anaphylaxis",
+  "critical": true
+ },
+ {
+  "query": "kid fell in the river and was pulled out of the water",
+  "expect": "drowning-water-rescue",
+  "critical": true
+ },
+ {
+  "query": "someone is drowning in the lake",
+  "expect": "drowning-water-rescue",
+  "critical": true
+ },
+ {
+  "query": "we have a headache and dizziness and a generator running inside the room",
+  "expect": "carbon-monoxide",
+  "critical": true
+ },
+ {
+  "query": "hot dry skin and confused after hiking in the sun, he has heat stroke",
+  "expect": "heat-illness",
+  "critical": true
+ },
+ {
+  "query": "teammate shivering and confused after falling in the cold river",
+  "expect": [
+   "hypothermia",
+   "drowning-water-rescue"
+  ]
+ },
+ {
+  "query": "he is unconscious but breathing",
+  "expect": "unresponsive-breathing",
+  "critical": true
+ },
+ {
+  "query": "she is having a seizure",
+  "expect": "unresponsive-breathing",
+  "critical": true
+ },
+ {
+  "query": "he hit his head and keeps vomiting",
+  "expect": "head-injury"
+ },
+ {
+  "query": "touched a live wire and got an electric shock",
+  "expect": "burns",
+  "critical": true
+ },
+ {
+  "query": "smoke is filling the room and I'm trapped",
+  "expect": "fire-escape-smoke",
+  "critical": true
+ },
+ {
+  "query": "flash flood water is rising and my car is stuck",
+  "expect": "flood-water-hazards",
+  "critical": true
+ },
+ {
+  "query": "the ground is shaking, earthquake",
+  "expect": "earthquake",
+  "critical": true
+ },
+ {
+  "query": "a stray dog bit me",
+  "expect": "animal-bite-rabies"
+ },
+ {
+  "query": "monkey scratched my arm at the temple",
+  "expect": "animal-bite-rabies"
+ },
+ {
+  "query": "I burned my hand on the stove",
+  "expect": "burns"
+ },
+ {
+  "query": "scalded by boiling water",
+  "expect": "burns"
+ },
+ {
+  "query": "my leg is bent the wrong way after a fall, I think it's broken",
+  "expect": "fracture-sprain"
+ },
+ {
+  "query": "twisted my ankle and can't walk",
+  "expect": "fracture-sprain"
+ },
+ {
+  "query": "how do I make river water safe to drink",
+  "expect": "water-sourcing-purification"
+ },
+ {
+  "query": "I'm very thirsty and have no water",
+  "expect": "water-sourcing-purification"
+ },
+ {
+  "query": "severe diarrhea and vomiting, how to make ORS at home",
+  "expect": "dehydration-diarrhea-ors"
+ },
+ {
+  "query": "how do I start a fire with wet wood",
+  "expect": "fire-basics"
+ },
+ {
+  "query": "I'm lost in the forest and it's getting dark",
+  "expect": [
+   "navigation-lost",
+   "stop-think-observe-plan",
+   "shelter-warmth"
+  ]
+ },
+ {
+  "query": "which way is north without a compass",
+  "expect": "navigation-lost"
+ },
+ {
+  "query": "how to signal a rescue helicopter",
+  "expect": "signaling-rescue"
+ },
+ {
+  "query": "my phone has no network and the battery is low",
+  "expect": "phone-no-signal"
+ },
+ {
+  "query": "who do I call for an ambulance in India",
+  "expect": "emergency-numbers"
+ },
+ {
+  "query": "I'm panicking and don't know what to do",
+  "expect": "stop-think-observe-plan"
+ },
+ {
+  "query": "what should I do first to survive, water or food",
+  "expect": "rule-of-3s"
+ },
+ {
+  "query": "need shelter for tonight, it's cold and raining",
+  "expect": [
+   "shelter-warmth",
+   "hypothermia"
+  ]
+ },
+ {
+  "query": "caught in a thunderstorm on a ridge",
+  "expect": "lightning-storm"
+ },
+ {
+  "query": "pale cold clammy skin and fast pulse after losing blood",
+  "expect": "shock"
+ },
+ {
+  "query": "small cut on my finger, how to clean it",
+  "expect": "wound-care-infection"
+ },
+ {
+  "query": "trapped in a lift during a blackout",
+  "expect": "any-emergency"
+ },
+ {
+  "query": "our car broke down on an empty highway at night",
+  "expect": [
+   "any-emergency",
+   "shelter-warmth",
+   "signaling-rescue"
+  ]
+ },
+ {
+  "query": "boat capsized far from the shore",
+  "expect": [
+   "any-emergency",
+   "drowning-water-rescue"
+  ]
+ },
+ {
+  "query": "avalanche buried my friend",
+  "expect": [
+   "any-emergency",
+   "hypothermia"
+  ]
+ },
+ {
+  "query": "stuck on a roof after a cyclone and the water keeps rising",
+  "expect": [
+   "flood-water-hazards",
+   "any-emergency"
+  ]
+ },
+ {
+  "query": "what do I do",
+  "expect": [
+   "any-emergency",
+   "stop-think-observe-plan"
+  ]
+ }
+]

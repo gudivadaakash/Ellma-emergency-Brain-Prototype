@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ellma"
+version = "0.1.0"
+description = "Offline-first survival decision aid: vetted field cards + BM25 retrieval + optional local LLM (Ollama / llama.cpp)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["offline", "survival", "first-aid", "rag", "llm", "ollama", "llama.cpp", "emergency"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []  # standard library only, on purpose
+
+[project.scripts]
+ellma = "ellma.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ellma = ["knowledge/*.md", "data/*.json"]
