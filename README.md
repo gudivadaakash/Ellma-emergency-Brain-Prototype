@@ -149,4 +149,4 @@ Ellma is an educational decision aid. It is **not** a medical device, a doctor o
 
 ## License
 
-MIT. Built by Gudivada Akash ([LinkedIn](https://www.linkedin.com/in/gudivada-akash)).
+MIT. Built by Gudivada Akash ([LinkedIn](https://www.linkedin.com/in/akash-gudivada)).
